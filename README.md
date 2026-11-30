@@ -1,3 +1,6 @@
+#### 公式版 Vidtuber 2.1.13 (jeanslack/Vidtuber) を元にした、非公式のフォークです。
+#### 公式の作者とは関係ありません。この版について、公式の作者へ問い合わせないでください。
+---
 # **Vidtuber**
 [![Image](https://img.shields.io/static/v1?label=python&logo=python&message=3.11%20|%203.12%20|%203.13%20|%203.14%20|%203.15&color=blue)](https://www.python.org/downloads/)
 [![Image](https://img.shields.io/badge/license-GPLv3-orange)](https://github.com/jeanslack/Vidtuber/blob/master/LICENSE)
