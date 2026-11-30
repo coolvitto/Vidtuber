@@ -6,7 +6,7 @@ Compatibility: Python3, wxPython Phoenix
 Author: Gianluca Pernigotto <jeanlucperni@gmail.com>
 Copyleft - 2025 Gianluca Pernigotto <jeanlucperni@gmail.com>
 license: GPL3
-Rev: July.17.2023
+Rev: Nov.30.2026
 Code checker: flake8, pylint
 
 This file is part of Vidtuber.
@@ -39,24 +39,23 @@ class SubtitleEditor(wx.Dialog):
     BLACK = '#1f1f1f'
     get = wx.GetApp()  # get data from bootstrap
     APPICON = get.iconset['vidtuber']
-    SUBS_LANG = {
-       "en": _("English"),
-       "fr": _("French"),
-       "de": _("German"),
-       "el": _("Greek"),
-       "he": _("Hebrew"),
-       "it": _("Italian"),
-       "nl": _("Dutch"),
-       "pl": _("Polish"),
-       "pt": _("Portuguese"),
-       "ru": _("Russian"),
-       "es": _("Spanish"),
-       "sv": _("Swedish"),
-       "tr": _("Turkish"),
-       "sq": _("Albanian"),
-       "zh": _("Chinese"),
-       "ja": _("Japanese"),
-    }
+    SUBS_LANG = {"en": _("English"),
+                 "fr": _("French"),
+                 "de": _("German"),
+                 "el": _("Greek"),
+                 "he": _("Hebrew"),
+                 "it": _("Italian"),
+                 "nl": _("Dutch"),
+                 "pl": _("Polish"),
+                 "pt": _("Portuguese"),
+                 "ru": _("Russian"),
+                 "es": _("Spanish"),
+                 "sv": _("Swedish"),
+                 "tr": _("Turkish"),
+                 "sq": _("Albanian"),
+                 "zh": _("Chinese"),
+                 "ja": _("Japanese"),
+                 }
 
     def __init__(self, parent, data):
         """
