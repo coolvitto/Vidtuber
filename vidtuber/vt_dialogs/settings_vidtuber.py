@@ -6,7 +6,7 @@ Compatibility: Python3, wxPython Phoenix
 Author: Gianluca Pernigotto <jeanlucperni@gmail.com>
 Copyleft - 2025 Gianluca Pernigotto <jeanlucperni@gmail.com>
 license: GPL3
-Rev: October.26.2026
+Rev: Nov.30.2026
 Code checker: flake8, pylint
 
 This file is part of Vidtuber.
@@ -326,11 +326,11 @@ class SetUp(wx.Dialog):
             labdirtitle.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL, wx.BOLD))
             labexitopt.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL, wx.BOLD))
             labendop.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL, wx.BOLD))
-            labendopdescr.SetFont(wx.Font(8, wx.SWISS, wx.NORMAL, wx.NORMAL))
+            labendopdescr.SetFont(wx.Font(9, wx.SWISS, wx.NORMAL, wx.NORMAL))
             labFFexec.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL, wx.BOLD))
-            labffdescr.SetFont(wx.Font(8, wx.SWISS, wx.NORMAL, wx.NORMAL))
+            labffdescr.SetFont(wx.Font(9, wx.SWISS, wx.NORMAL, wx.NORMAL))
             labytdlpexe.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL, wx.BOLD))
-            labytexec.SetFont(wx.Font(8, wx.SWISS, wx.NORMAL, wx.NORMAL))
+            labytexec.SetFont(wx.Font(9, wx.SWISS, wx.NORMAL, wx.NORMAL))
             labappe.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL, wx.BOLD))
 
         tip = (_("Type sudo password here, only for Unix-like operating "
@@ -477,7 +477,7 @@ class SetUp(wx.Dialog):
             else:
                 if not os.access(status[1], os.X_OK):
                     msg = _('Execute permission is not granted for this file:')
-                    wx.MessageBox('{0}\n\n«{1}»'.format(msg, status[1]),
+                    wx.MessageBox('{0}\n\n束{1}損'.format(msg, status[1]),
                                   _('Vidtuber - Warning!'),
                                   wx.ICON_WARNING, self)
                     return
@@ -498,7 +498,7 @@ class SetUp(wx.Dialog):
             if fdlg.ShowModal() == wx.ID_OK:
                 if not os.access(fdlg.GetPath(), os.X_OK):
                     msg = _('Execute permission is not granted for this file:')
-                    wx.MessageBox('{0}\n\n«{1}»'.format(msg, fdlg.GetPath()),
+                    wx.MessageBox('{0}\n\n束{1}損'.format(msg, fdlg.GetPath()),
                                   _('Vidtuber - Warning!'),
                                   wx.ICON_WARNING, self)
                     return
@@ -529,7 +529,7 @@ class SetUp(wx.Dialog):
             else:
                 if not os.access(status[1], os.X_OK):
                     msg = _('Execute permission is not granted for this file:')
-                    wx.MessageBox('{0}\n\n«{1}»'.format(msg, status[1]),
+                    wx.MessageBox('{0}\n\n束{1}損'.format(msg, status[1]),
                                   _('Vidtuber - Warning!'),
                                   wx.ICON_WARNING, self)
                     return
@@ -550,7 +550,7 @@ class SetUp(wx.Dialog):
             if fdlg.ShowModal() == wx.ID_OK:
                 if not os.access(fdlg.GetPath(), os.X_OK):
                     msg = _('Execute permission is not granted for this file:')
-                    wx.MessageBox('{0}\n\n«{1}»'.format(msg, fdlg.GetPath()),
+                    wx.MessageBox('{0}\n\n束{1}損'.format(msg, fdlg.GetPath()),
                                   _('Vidtuber - Warning!'),
                                   wx.ICON_WARNING, self)
                     return
@@ -584,7 +584,7 @@ class SetUp(wx.Dialog):
         else:
             if not os.access(status[1], os.X_OK):
                 msg = _('Execute permission is not granted for this file:')
-                wx.MessageBox('{0}\n\n«{1}»'.format(msg, status[1]),
+                wx.MessageBox('{0}\n\n束{1}損'.format(msg, status[1]),
                               _('Vidtuber - Warning!'),
                               wx.ICON_WARNING, self)
                 return
@@ -615,7 +615,7 @@ class SetUp(wx.Dialog):
             if fdlg.ShowModal() == wx.ID_OK:
                 if not os.access(fdlg.GetPath(), os.X_OK):
                     msg = _('Execute permission is not granted for this file:')
-                    wx.MessageBox('{0}\n\n«{1}»'.format(msg, fdlg.GetPath()),
+                    wx.MessageBox('{0}\n\n束{1}損'.format(msg, fdlg.GetPath()),
                                   _('Vidtuber - Warning!'),
                                   wx.ICON_WARNING, self)
                     return
