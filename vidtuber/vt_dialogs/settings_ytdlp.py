@@ -6,7 +6,7 @@ Compatibility: Python3, wxPython Phoenix
 Author: Gianluca Pernigotto <jeanlucperni@gmail.com>
 Copyleft - 2025 Gianluca Pernigotto <jeanlucperni@gmail.com>
 license: GPL3
-Rev: Oct.28.2026
+Rev: Nov.30.2026
 Code checker: flake8, pylint
 
 This file is part of Vidtuber.
@@ -477,19 +477,19 @@ class YtdlpSettings(wx.Dialog):
             labcookgen.SetFont(wx.Font(11, wx.SWISS, wx.NORMAL, wx.NORMAL))
         else:
             labdown.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL, wx.BOLD))
-            labdwmsg.SetFont(wx.Font(8, wx.SWISS, wx.NORMAL, wx.NORMAL))
+            labdwmsg.SetFont(wx.Font(9, wx.SWISS, wx.NORMAL, wx.NORMAL))
             labexdtitle.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL, wx.BOLD))
             labproxtitle.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL, wx.BOLD))
-            labproxy.SetFont(wx.Font(8, wx.SWISS, wx.NORMAL, wx.NORMAL))
+            labproxy.SetFont(wx.Font(9, wx.SWISS, wx.NORMAL, wx.NORMAL))
             labtouttitle.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL, wx.BOLD))
-            labtimeout.SetFont(wx.Font(8, wx.SWISS, wx.NORMAL, wx.NORMAL))
+            labtimeout.SetFont(wx.Font(9, wx.SWISS, wx.NORMAL, wx.NORMAL))
             labgeoproxtitle.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL,
                                             wx.BOLD))
-            labgeogeneral.SetFont(wx.Font(8, wx.SWISS, wx.NORMAL, wx.NORMAL))
+            labgeogeneral.SetFont(wx.Font(9, wx.SWISS, wx.NORMAL, wx.NORMAL))
             labauthtitle.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL, wx.BOLD))
-            labauthgen.SetFont(wx.Font(8, wx.SWISS, wx.NORMAL, wx.NORMAL))
+            labauthgen.SetFont(wx.Font(9, wx.SWISS, wx.NORMAL, wx.NORMAL))
             labcooktitle.SetFont(wx.Font(10, wx.DEFAULT, wx.NORMAL, wx.BOLD))
-            labcookgen.SetFont(wx.Font(8, wx.SWISS, wx.NORMAL, wx.NORMAL))
+            labcookgen.SetFont(wx.Font(9, wx.SWISS, wx.NORMAL, wx.NORMAL))
 
         self.SetTitle(_("User Options"))
 
