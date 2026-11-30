@@ -5,7 +5,7 @@ Purpose: Application constants
 Created: 06/04/2012
 
 Edited by Gianluca (jeanslack) Pernigotto
-Update: July 28 2024
+Update: Nov 30 2026
 
 Visit the complete list of the wx.Language CONSTANT identifiers at:
 <https://docs.wxpython.org/wx.Language.enumeration.html#wx-language>
